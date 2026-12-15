@@ -8,7 +8,7 @@ on:
 jobs:
   test_variables:
     env:
-      JOB_VAR: "Job level variable
+      JOB_VAR: "Job level variable"
     name: job to test variables
     runs-on: ubentu-latest
     steps:
@@ -23,6 +23,6 @@ jobs:
           echo $JOB_VAR
           echo $STEP_VAR
           echo ${{ vars.CONF_VAR }}
-          echo ${{ se3crets.A_SECRET }}
+          echo ${{ secrets.A_SECRET }}
 
         
