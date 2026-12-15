@@ -10,7 +10,7 @@ jobs:
     env:
       JOB_VAR: "Job level variable"
     name: job to test variables
-    runs-on: ubentu-latest
+    runs-on: ubuntu-latest
     steps:
       - name: test variables
         id: stepVar
