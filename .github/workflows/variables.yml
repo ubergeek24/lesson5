@@ -25,7 +25,7 @@ jobs:
         if: ${{ contains(env.aString, 'this') }}
         run: |
           echo "our string var contains the work this"
-          echos "but there is a typo that will make this step fail"
+          echo "but there is a typo that will make this step fail"
       - name: test status check and format function
         if: ${{ failure() }}
         env:
